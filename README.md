@@ -56,6 +56,10 @@ To use Gemini instead, set `GOOGLE_API_KEY` and replace `model=model(...)` in a 
 
 Tested on google-adk 2.11.0 and Python 3.12. ADK moves quickly, so newer versions may behave differently.
 
+## License
+
+[MIT](LICENSE). Use the code however you like, and keep the copyright notice.
+
 ---
 
 Made by [Hexcursion Studio](https://hexcursion.com). Questions are welcome in the [video comments](https://www.youtube.com/watch?v=-rdLlnd9co8).
